@@ -18,7 +18,9 @@ Each page includes:
 - WhatsApp RSVP button
 
 The bride page has Muraffah's name first, her family first, and the bride-side
-RSVP number (0314 2167125). The groom page keeps the original order.
+RSVP footer ("Awaiting to welcome all family members" with +92 300 4206556 and
++92 327 4877272, no names). Its RSVP button dials +92 300 4206556 directly.
+The groom page keeps the original order.
 
 All fonts, images and sounds are embedded inside each `index.html`, so they work
 without internet. The `img/`, `sfx/` and `fonts/` folders contain the original
